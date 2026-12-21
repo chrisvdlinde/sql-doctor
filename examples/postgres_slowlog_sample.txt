@@ -1,0 +1,10 @@
+2026-12-18 09:12:33.123 EST user=app dbname=sales LOG:  duration: 1234.567 ms  statement: SELECT * FROM orders WHERE customer_id = 4812 AND status = 'pending'
+2026-12-18 09:12:35.456 EST user=app dbname=sales LOG:  duration: 89.123 ms  statement: SELECT * FROM orders WHERE customer_id = 1102 AND status = 'paid'
+2026-12-18 09:12:41.789 EST user=app dbname=sales LOG:  duration: 2341.900 ms  statement: SELECT * FROM orders WHERE customer_id = 99 AND status = 'failed'
+2026-12-18 09:13:02.011 EST user=app dbname=sales LOG:  duration: 1502.340 ms  statement: SELECT * FROM orders WHERE customer_id = 77 AND status = 'pending'
+2026-12-18 09:13:15.222 EST user=app dbname=sales LOG:  duration: 45.678 ms  statement: SELECT count(*) FROM customers WHERE country = 'US'
+2026-12-18 09:14:01.333 EST user=app dbname=sales LOG:  duration: 3120.450 ms  statement: SELECT * FROM orders WHERE customer_id = 500 AND status IN ('pending', 'failed', 'paid')
+2026-12-18 09:14:22.444 EST user=report dbname=sales LOG:  duration: 560.789 ms  statement: UPDATE orders SET status = 'paid' WHERE id = 123456
+2026-12-18 09:15:03.555 EST user=app dbname=sales LOG:  duration: 1890.012 ms  statement: SELECT * FROM orders WHERE customer_id = 300 AND status = 'refunded'
+2026-12-18 09:15:44.666 EST user=app dbname=sales LOG:  duration: 67.890 ms  statement: SELECT name, email FROM customers WHERE email = 'user1@example.com'
+2026-12-18 09:16:12.777 EST user=app dbname=sales LOG:  duration: 1455.234 ms  statement: SELECT * FROM orders WHERE customer_id = 640 AND status = 'pending'
